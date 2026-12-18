@@ -1,0 +1,12 @@
+M001|admin|admin|Manager Yeo|admin@apu.edu.my|012-1231231|MANAGER
+M002|jane_mgr|manager123|Jane Lee|jane@apu.edu.my|0124567890|MANAGER
+C001|sarah_cs|sarah|Sarah|sarah@apu.edu.my|0198765432|COUNTER_STAFF
+C002|kevin_cs|staff123|Kevin Tan|kevin@apu.edu.my|0167778888|COUNTER_STAFF
+T001|raj_tech|rajraj|Raj|raj@apu.edu.my|0111222333|TECHNICIAN
+T002|aisha_tech|tech1234|Aisha Binti|aisha@apu.edu.my|0119988776|TECHNICIAN
+T003|david_tech|tech1234|David Wong|david@apu.edu.my|0145566778|TECHNICIAN
+U001|alice|alice|Alice|alice@gmail.com|016-6778899|CUSTOMER|VAD 1234
+U002|bob|cust1234|Bob Chen|bob@gmail.com|012-3344556|CUSTOMER|BQR 8899, WXX 5566
+U003|chloe|cust1234|Chloe Ng|chloe@gmail.com|017-7889900|CUSTOMER|PEN 1010
+C003|bab|asdf|Bab Leo|bableo@hotmail.com|012-0987894|COUNTER_STAFF
+T004|cac|asdf|Cac|caccac@gmail.com|012-2345678|TECHNICIAN

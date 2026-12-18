@@ -1,0 +1,9 @@
+INS0001|A0001|true|true|true|true|true|true|true|true|COMPLETED|Engine oil and filter replaced. Brake pads look good for another 10k km.|2026-05-20 10:45
+INS0002|A0002|true|true|true|true|true|true|true|true|COMPLETED|Full major service completed. Spark plugs and transmission fluid changed.|2026-05-21 14:30
+INS0003|A0003|true|true|true|true|true|true|true|true|COMPLETED|Done|2026-05-26 14:56
+INS0004|A0006|true|true|true|true|true|true|true|true|COMPLETED|Standard service done. Pending customer collection.|2026-05-25 11:45
+INS0005|A0009|true|true|true|true|true|true|true|true|COMPLETED|Replaced timing belt and water pump. Engine runs perfectly now.|2026-05-22 14:20
+INS0006|A0010|true|true|false|false|false|false|false|false|IN_PROGRESS|Checking standard filters right now.|2026-05-26 15:45
+INS0007|A0012|true|true|true|true|true|true|true|true|COMPLETED|Found the rattling noise. Needs new suspension bushings.|2026-05-26 11:15
+INS0008|A0014|true|true|true|true|true|true|true|true|COMPLETED|Basic service completed. Fluid levels topped up.|2026-05-25 16:30
+INS0009|A0015|true|false|true|false|true|false|true|false|COMPLETED|very good|2026-05-26 16:21
